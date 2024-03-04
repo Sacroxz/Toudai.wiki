@@ -4,6 +4,6 @@
 - [Features](Features)
 
 **Resources for Developers 🧑‍💻**
-- [Getting Started](Getting Started)
-- [Architecture](https://github.com/Sacroxz/Todai)
-- [Data model](https://github.com/Sacroxz/Todai)
+- [Getting Started](Getting-Started)
+- [Architecture](Architecture)
+- [Data Model](Data-Model)
