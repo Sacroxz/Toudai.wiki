@@ -9,5 +9,5 @@ Welcome to the Todai wiki! This wiki currently consists of the following pages:
 ### Resources for Developers
 - [Getting Started](Getting-Started): Step-by-step instructions for setting up the development environment.
 - [Architecture](Architecture): App architecture and design patterns.
-- [Data Model](Data-Model): Entities, attributes and the database schema.
+- [Data Model](Data-Model): Entities, attributes and database schema.
 - [Contributing](Contributing): Guidelines for developing Todai and submitting pull requests.
