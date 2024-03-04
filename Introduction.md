@@ -1,7 +1,7 @@
 # Toudai
-Toudai is a hassle-free habit tracking app that helps you effortlessly maintain and grow your habits. With its minimalist interface, you can easily track and maintain your habits, organize them into categories and get timely reminders to stay on track.
+Toudai is a user-friendly habit tracker app that simplifies the process of monitoring and cultivating healthy habits. It's intuitive interface allows you to easily monitor and maintain your habits, categorize them in a simplistic manner, and receive timely reminders to maintain focus and consistency.
+
 ## Features
-- **⚡ Fast and efficient user interactions**: Toudai's interface is designed for speed and ease of use, so you can quickly track your habits without spending too much time in the app itself.
-- **🎯 Habit tracking without the stress**: With Toudai, you can track the last time you did your habit, and get notified when it's time to do it again.
-- **🔠 Sort and organize your habits**: Toudai allows you to organize your habits into categories, like a health-focused category, a learning category, and more.
-- **📁 Keep your data safe**: With Toudai you can export your data to a Excel sheet or CSV file, so you can always have a backup of your hard-earned habits.
+- **⚡ Fast and efficient user interactions**: Toudai's interface is designed for simplicity, allowing for quick and easy habit tracking.
+- **🎯 Habit tracking without the stress**: Don't overthink tracking your habits. Simply log when you last performed a habit and receive timely notifications when it's time to do it again.
+- **📁 Secure data backup**: Toudai provides the option to backup your data, ensuring your progress is never lost.
