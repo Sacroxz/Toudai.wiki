@@ -2,6 +2,7 @@
 
 **Resources for Users 👨‍💼**
 - [Features](Features)
+- [FAQ](FAQ)
 
 **Resources for Developers 🧑‍💻**
 - [Getting Started](Getting-Started)
