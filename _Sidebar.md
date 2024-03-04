@@ -3,7 +3,6 @@
 **Resources for Users 👨‍💼**
 - [Introduction](Introduction)
 - [Installation](Installation)
-- [Features](Features)
 - [FAQ](FAQ)
 
 **Resources for Developers 🧑‍💻**
