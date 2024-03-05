@@ -1,5 +1,5 @@
 # Toudai
-Toudai is a minimalist habit tracking app. It's designed to be easy-to-use and efficient in keeping track of the last time you complete habits.
+Toudai is a minimalist habit tracking app. It's designed to be easy-to-use and efficient in keeping track of the last time you completed habits.
 ## Features
 ### ⚡ Quick Interaction
 With its fast and simple interface, users can quickly add, edit and view their habits.
